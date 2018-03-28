@@ -4,7 +4,7 @@ Welcome to the food-help wiki!
 
 [Food Help Live](#)
 * [MVP List](mvp-list)
-* Component Hierarchy with Wireframes
+* [Component Hierarchy with Wireframes](Component-Hierarchy)
 * Sample State
 * Routes
 * [Schema](Database-Schema)
