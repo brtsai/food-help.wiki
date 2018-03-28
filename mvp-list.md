@@ -1,16 +1,6 @@
 MVP List
 Food Help, a Yelp clone, is a social media application that allows users to crowd source reviews of restaurants and other food-related businesses.
 
-
-Business Page
-Search / filters
-Reviews / ratings
-
-Map
-Bonus: Mark reviews funny, cool, useful etc.
-Bonus: Profile
-Bonus: Friends
-
 1. Hosting on Heroku (04/03/2018)
 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
 Users can sign up, sign in, log out
@@ -32,3 +22,7 @@ Users can leave ratings out of 5 on the business' Food Help page
 6. Map (04/12/2018, 1 day)
 The map image on a business' page expands into an interactive map modal when clicked on
 7. Production README (04/13/2018, 0.5 days)
+
+* Bonus: Mark reviews funny, cool, useful etc.
+* Bonus: Profile
+* Bonus: Friends
