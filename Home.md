@@ -7,4 +7,4 @@ Welcome to the food-help wiki!
 * Component Hierarchy with Wireframes
 * Sample State
 * Routes
-* Schema
+* [Schema](Database-Schema)
