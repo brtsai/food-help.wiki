@@ -1,1 +1,6 @@
-Under Construction
+## **General**
+
+* App
+	* Navbar
+	* Mainpage
+	* Footer
