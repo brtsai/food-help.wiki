@@ -18,5 +18,8 @@
 
 ## **Business Page**
 * Business Page Container
-	* Business Page
+	* Business Information
+	* Location/Contact Information
+	* Images Trifold
+
 ![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/business_page/business_page_wireframe.png)
