@@ -12,6 +12,7 @@
 ## **Session Form**
 * Session Form Container
 	* Session Form
+
 ![session form wireframe: large box containing top to bottom: navbar section (with logo), mainpage section (with login form and login art), footer section (with text: github, linkedin)](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/session_form/session_form_wireframe.png)
 
 ***
