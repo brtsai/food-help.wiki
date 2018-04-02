@@ -8,6 +8,8 @@
 | username | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
+| city | string | not null |
+| state | string | not null |
 
 ## **businesses**
 
@@ -15,13 +17,6 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | name | string | not null, indexed |
-
-## **location_information**
-
-| **column name** | **data type** | **details** |
-| --- | --- | --- |
-| id | integer | not null, primary key |
-| business | integer | not null, foreign key, indexed |
 | latitude | precision | not null |
 | longitude | precision | not null |
 
