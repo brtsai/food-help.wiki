@@ -15,3 +15,12 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | name | string | not null, indexed |
+
+## **location_information**
+
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| business | integer | not null, foreign key |
+| latitude | precision | not null |
+| longitude | precision | not null |
