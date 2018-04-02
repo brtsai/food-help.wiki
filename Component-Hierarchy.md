@@ -32,7 +32,7 @@
 	* Near (address) Bar
 	* Example Search Links
 
-![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/search_filters/search-filters_wireframe.png)
+![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/search_filters/search_filters_wireframe.png)
 ***
 
 ## **Map Modal Component**
