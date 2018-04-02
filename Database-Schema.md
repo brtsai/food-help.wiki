@@ -8,6 +8,7 @@
 | username | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
+| profile_picture_url | string | not null |
 | city | string | not null |
 | state | string | not null |
 
