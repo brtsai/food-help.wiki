@@ -23,3 +23,13 @@
 	* Images Trifold
 
 ![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/business_page/business_page_wireframe.png)
+
+***
+
+## **Search Filter Page**
+* Search Filter Container
+	* Find (search) Bar
+	* Near (address) Bar
+	* Example Search Links
+
+![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/search_filters/search-filters_wireframe.png)
