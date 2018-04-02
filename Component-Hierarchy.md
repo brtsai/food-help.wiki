@@ -33,3 +33,12 @@
 	* Example Search Links
 
 ![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/search_filters/search-filters_wireframe.png)
+***
+
+## **Map Modal Component**
+* Map Modal Container
+	* Greyed Out Background
+	* Embedded Maps Widget
+	* Restaurant Centered Marker
+
+![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/map/map_modal_wireframe.png)
