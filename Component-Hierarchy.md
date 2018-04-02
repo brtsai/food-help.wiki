@@ -42,3 +42,11 @@
 	* Restaurant Centered Marker
 
 ![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/map/map_modal_wireframe.png)
+
+## **Ratings and Reviews Component**
+* Ratings and Reviews Container
+	* Contains Reviewer Profile Picture and Information
+	* Contains Dated Rating
+	* Contains Review
+
+![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/ratings_and_reviews/ratings_and_reviews_wireframe.png)
