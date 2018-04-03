@@ -17,9 +17,20 @@
 | **column name** | **data type** | **details** |
 | --- | --- | --- |
 | id | integer | not null, primary key |
+| owner | integer | not null, foreign key|
 | name | string | not null, indexed |
+| neighbourhood | string | |
+| address | string | not null |
+| city | string | not null |
+| state | string | not null |
+| postal_code | integer | not null |
 | latitude | precision | not null |
 | longitude | precision | not null |
+
+## **business categories**
+
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
 
 ## **review**
 
