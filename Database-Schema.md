@@ -26,6 +26,7 @@
 | postal_code | integer | not null |
 | latitude | precision | not null |
 | longitude | precision | not null |
+| price | real | not null |
 
 ## **business categories**
 
