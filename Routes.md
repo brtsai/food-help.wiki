@@ -16,8 +16,13 @@
 ### **users**
 * ```POST /api/users``` - sign up
 
+### **session**
+* ```POST /api/session``` - login
+* ```DELETE /api/session``` - logout
+
 ### **businesses**
 * ```GET /api/businesses``` - returns relevant businesses (filtered by data/params)
+* ```POST /api/businesses``` - create a new business
 * ```GET /api/businesses/:id``` - returns a business
 
 ### **reviews**
