@@ -31,6 +31,16 @@
 
 | **column name** | **data type** | **details** |
 | --- | --- | --- |
+| id | integer | not null, primary key |
+| category | string | not null, indexed |
+
+## **business category membership**
+
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| category_id | integer | not null, foreign key |
+| business_id | integer | not null, foreign key |
 
 ## **review**
 
