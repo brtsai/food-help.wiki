@@ -6,6 +6,8 @@
 * ```/signup```
 * ```/biz/:businessId``` business show
 * ```/biz/:businessId/writeareview```
+* ```/writeareview/:id/edit```
+* ```/biz/add```
 
 ***
 
