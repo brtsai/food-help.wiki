@@ -17,7 +17,7 @@
 | **column name** | **data type** | **details** |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| owner | integer | not null, foreign key|
+| owner_id | integer | not null, foreign key|
 | name | string | not null, indexed |
 | neighbourhood | string | |
 | address | string | not null |
@@ -48,7 +48,7 @@
 | **column name** | **data type** | **details** |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| user | integer | not null, foreign key |
-| business | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| business_id | integer | not null, foreign key |
 | rating | real | not null |
 | review | text | not null |
