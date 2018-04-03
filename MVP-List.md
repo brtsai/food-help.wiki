@@ -8,6 +8,7 @@ Food Help, a Yelp clone, is a social media application that allows users to crow
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (create reviews, ratings, business pages)
 ### **3. Business Page (04/06/2018, 2 days)**
+* Users can add/own business pages
 * Users can view a business' page
 * A business page has a list of information for the business (ie. Name, Address, Hours of operation, price range, other info)
 * A business page has a static image of its location on a map
