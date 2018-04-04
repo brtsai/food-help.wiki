@@ -27,6 +27,16 @@
 
 ***
 
+## **Add Business Form Component**
+* Add Business Form Container
+	* Contains form for adding a business to Food Help
+	* Bonus: Did you mean ${pre-existing business}?
+	* Bonus: Map that shows the location entered on the add business form
+
+![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/add_business_form/add_business_form_wireframe.png)
+
+***
+
 ## **Search Filter Page**
 * Search Filter Container
 	* Find (search) Bar
@@ -60,11 +70,3 @@
 	* Contains Form Submission Button
 
 ![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/review_form/review_form_wireframe.png)
-
-## **Add Business Form Component**
-* Add Business Form Container
-	* Contains form for adding a business to Food Help
-	* Bonus: Did you mean ${pre-existing business}?
-	* Bonus: Map that shows the location entered on the add business form
-
-![alt text](https://github.com/brtsai/food-help/blob/master/documentation/wiki/component-hierarchy/add_business_form/add_business_form_wireframe.png)
