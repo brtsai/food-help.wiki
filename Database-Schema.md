@@ -43,15 +43,6 @@
 | category_id | integer | not null, foreign key |
 | business_id | integer | not null, foreign key |
 
-## **Bonus: images**
-
-| **column name** | **data type** | **details** |
-| --- | --- | --- |
-| id | integer | not null, primary key|
-| user_id | integer | not null, foreign key |
-| business_id | integer | not null, foreign key |
-| image_url | integer | not null, foreign key |
-
 ## **review**
 
 | **column name** | **data type** | **details** |
@@ -61,3 +52,12 @@
 | business_id | integer | not null, foreign key |
 | rating | real | not null |
 | review | text | not null |
+
+## **Bonus: images**
+
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| user_id | integer | not null, foreign key |
+| business_id | integer | not null, foreign key |
+| image_url | integer | not null, foreign key |
