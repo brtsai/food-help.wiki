@@ -43,7 +43,7 @@
 | category_id | integer | not null, foreign key |
 | business_id | integer | not null, foreign key |
 
-## **business image**
+## **Bonus: images**
 
 | **column name** | **data type** | **details** |
 | --- | --- | --- |
