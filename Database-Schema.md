@@ -24,9 +24,9 @@
 | city | string | not null |
 | state | string | not null |
 | postal_code | integer | not null |
-| latitude | precision | not null |
-| longitude | precision | not null |
-| price | real | not null |
+| latitude | decimal | not null |
+| longitude | decimal | not null |
+| price | decimal | not null |
 
 ## **business categories**
 
