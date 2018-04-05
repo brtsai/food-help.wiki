@@ -43,6 +43,15 @@
 | category_id | integer | not null, foreign key |
 | business_id | integer | not null, foreign key |
 
+## **business image**
+
+| **column name** | **data type** | **details** |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| user_id | integer | not null, foreign key |
+| business_id | integer | not null, foreign key |
+| image_url | integer | not null, foreign key |
+
 ## **review**
 
 | **column name** | **data type** | **details** |
