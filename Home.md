@@ -2,7 +2,7 @@ Welcome to the food-help wiki!
 
 # Food Help Design Documents
 
-[Food Help Live](#)
+[Food Help Live](food-help.herokuapp.com)
 * [MVP List](mvp-list)
 * [Component Hierarchy with Wireframes](Component-Hierarchy)
 * [Sample State](Sample-State)
