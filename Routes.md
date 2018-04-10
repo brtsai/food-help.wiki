@@ -8,6 +8,7 @@
 * ```/biz/:businessId/writeareview```
 * ```/writeareview/:id/edit```
 * ```/biz/add```
+* ```/search```
 
 ***
 
@@ -21,9 +22,12 @@
 * ```DELETE /api/session``` - logout
 
 ### **businesses**
-* ```GET /api/businesses``` - returns relevant businesses (filtered by data/params)
+* ```GET /api/businesses``` - returns relevant businesses (filtered by data/params) (deprecated)
 * ```POST /api/businesses``` - create a new business
 * ```GET /api/businesses/:id``` - returns a business
+
+### **search**
+* ```GET /api/search``` - returns relevant businesses (based on query param string)
 
 ### **reviews**
 * ```GET /api/reviews``` - returns relevant reviews (filtered by data/params)
