@@ -32,6 +32,9 @@
         reviews: 2,
       }
     },
+    searchResults: [
+      4815
+    ],
     reviews: {
       49: {
         id: 49,
