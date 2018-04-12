@@ -17,6 +17,7 @@ Food Help, a Yelp clone, is a social media application that allows users to crow
 ### **4. Search (04/10/2018, 2 days)**
 * Users can search for businesses
 * Users can search for business categories and get related businesses
+* Search ranks businesses based on reasonable search criteria
 ### **5. Reviews and Ratings (04/11/2018?, 1 day)**
 * Users can write reviews of a business the business' Food Help page
 * Users can leave ratings out of 5 on the business' Food Help page
