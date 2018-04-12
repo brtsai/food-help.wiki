@@ -12,6 +12,7 @@
         reviews: 3236027,
         rating: 5.0,
         neighbourhood: "los leones",
+        reviews: [49, 2022],
       }
     },
     users: {
